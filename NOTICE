@@ -1,0 +1,16 @@
+AUTHORSHIP, COPYRIGHT & CRYPTOGRAPHIC PROVENANCE NOTICE
+Repository : https://github.com/skmainuddin745-spec/Smart-Dyeing-Process-Analytics
+Author     : SK Mainuddin (sk.mainuddin745@gmail.com)
+Copyright  : (c) 2026 SK Mainuddin. All Rights Reserved.
+Sealed UTC : 2026-12-30T14:41:10Z
+Policy     : Restricted Read-Only Academic Inspection | No Copying, Derivatives, Commercial Use, or AI/ML/TDM Ingestion
+
+================================================================================
+SHA-256 FILE PROVENANCE MANIFEST (6 files)
+================================================================================
+a35d568b59263a52960d59712ae4fdaa62ae289bc83f80b2124b9d742770909a  .gitignore
+7e860f0d2c7aab3333f2911b0d887d3fa82845d444762bc51b87490090c473ef  PROFESSOR_BRIEF.md
+61c2e6fed32f865d6865ea08596a6af5392a2824b2e234288a7fc96c01cd5c16  README.md
+43946926be77e38af16676261d73908ce0739e8bdda5c79e725e998fafc045fd  _verify_all_stats.py
+3487b43206cad7e974cca2efaaed7c9e9cca1af378238eb80ab47bdb201b6c46  generate_charts.py
+baf724595be71875daf3c914fc66b90726c682b028f2e3429eddf7e57cdf4b45  verification_report.json

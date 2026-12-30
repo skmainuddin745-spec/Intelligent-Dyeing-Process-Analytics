@@ -217,3 +217,11 @@ Every reported statistic is independently re-derived in `_verify_all_stats.py` f
 - Related project: [AI-Closed-Loop-Dyeing-Bangladesh](https://github.com/skmainuddin745-spec/AI-Closed-Loop-Dyeing-Bangladesh) - Full closed-loop ML pipeline
 - Welch's ANOVA: Welch, B.L. (1951). *On the comparison of several mean values.* Biometrika, 38, 330-336.
 - Michaelis-Menten: Johnson, K.A. & Goody, R.S. (2011). *The original Michaelis constant.* Biochemistry, 50(39), 8264-8269.
+
+---
+
+<!-- IP-PROTECTION-NOTICE -->
+## 🛡️ Copyright, Licensing & AI/TDM Opt-Out
+
+**© 2026 SK Mainuddin — All Rights Reserved.**  
+This repository is shared strictly for **read-only academic inspection and portfolio evaluation**. Copying, redistribution, commercial use, derivative works, and automated AI/ML training, scraping, or coding-agent replication are **expressly prohibited** without prior written permission (EU DSM Directive Art. 4(3) TDM opt-out enforced via [`LICENSE`](LICENSE), [`ai.txt`](ai.txt), [`robots.txt`](robots.txt), [`.well-known/tdmrep.json`](.well-known/tdmrep.json), and cryptographic SHA-256 authorship provenance in [`NOTICE`](NOTICE)). For collaboration or licensing inquiries, contact `sk.mainuddin745@gmail.com`.
