@@ -1,5 +1,5 @@
 ﻿"""
-Smart Dyeing Process Analytics â€” Chart Generator
+Intelligent Dyeing Process Analytics â€” Chart Generator
 =================================================
 Generates 8 rigorous, publication-quality matplotlib charts from
 real industrial knit fabric dyeing batch records.

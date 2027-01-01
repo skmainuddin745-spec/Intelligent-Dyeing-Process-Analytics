@@ -1,4 +1,4 @@
-﻿# Smart Dyeing Process Analytics â€” Research Brief (Verified v2)
+﻿# Intelligent Dyeing Process Analytics â€” Research Brief (Verified v2)
 ## Analysis Date: August 5, 2026 | Researcher: SK Mainuddin
 ## âœ… Statistics independently verified: 28/28 claims PASS, 0 FAIL
 ## Source: `_verify_all_stats.py` â†’ `verification_report.json`
@@ -8,7 +8,7 @@
 ---
 
 ## Project Identity
-- **Full Title:** Smart Dyeing: An AI-Driven, Closed-Loop Process Control System for Optimizing Resource Consumption in Knit Fabric Dyeing
+- **Full Title:** Intelligent Dyeing: An AI-Driven, Closed-Loop Process Control System for Optimizing Resource Consumption in Knit Fabric Dyeing
 - **Site:** Industrial Knit Dyeing Facility, Bangladesh (4 Production Units, 55 machines â€” Unit A, Unit D, Unit C)
 - **Supervisor:** Research Supervisor | **Researcher:** SK Mainuddin
 - **Sponsor:** Industrial Research Funding Consortium | **Ref:** Industrial Research Project | **SDG:** 9 & 12

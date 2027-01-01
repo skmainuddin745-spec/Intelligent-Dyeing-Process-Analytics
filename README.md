@@ -1,4 +1,4 @@
-# Smart Dyeing Process Analytics  -  Statistical Optimisation Suite
+# Intelligent Dyeing Process Analytics  -  Statistical Optimisation Suite
 
 > **Rigorous multi-method statistical analysis of a real-world industrial knit fabric dyeing dataset (660 production batches), with verified mathematics, reproducible charts, and a complete cross-validation framework  -  written to academic publication standards.**
 
@@ -6,7 +6,7 @@
 
 ## Project Overview
 
-This repository contains the complete analytical pipeline for optimising a **closed-loop Smart Dyeing** process for Bangladesh's knit fabric export industry. The study applies six statistical methods to 660 real production batches from an industrial dyeing facility, with every reported statistic independently re-verified by a dedicated audit script.
+This repository contains the complete analytical pipeline for optimising a **closed-loop Intelligent Dyeing** process for Bangladesh's knit fabric export industry. The study applies six statistical methods to 660 real production batches from an industrial dyeing facility, with every reported statistic independently re-verified by a dedicated audit script.
 
 **Core contributions:**
 

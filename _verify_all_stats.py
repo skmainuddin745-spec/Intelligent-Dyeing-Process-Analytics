@@ -1,5 +1,5 @@
 ﻿"""
-Smart Dyeing Process Analytics â€” Independent Statistical Verifier
+Intelligent Dyeing Process Analytics â€” Independent Statistical Verifier
 =================================================================
 Recomputes every reported statistic from scratch from the raw batch
 CSV and writes a machine-readable PASS/FAIL audit report.
@@ -42,7 +42,7 @@ from sklearn.metrics import accuracy_score
 def _parse_args() -> argparse.Namespace:
     """Parse optional CLI overrides for data file and output directory."""
     p = argparse.ArgumentParser(
-        description="Independently verify all reported Smart Dyeing statistics."
+        description="Independently verify all reported Intelligent Dyeing statistics."
     )
     p.add_argument(
         "--data", default=None,
@@ -92,7 +92,7 @@ def WARN(msg):
     print(f"  âš ï¸  WARN | {msg}")
 
 print("="*70)
-print("SMART DYEING â€” Statistical Verification Report")
+print("INTELLIGENT DYEING â€” Statistical Verification Report")
 print("Source:", CSV)
 print("="*70)
 
