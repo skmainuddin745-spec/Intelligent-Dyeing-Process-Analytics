@@ -2,15 +2,15 @@ AUTHORSHIP, COPYRIGHT & CRYPTOGRAPHIC PROVENANCE NOTICE
 Repository : https://github.com/skmainuddin745-spec/Intelligent-Dyeing-Process-Analytics
 Author     : SK Mainuddin (sk.mainuddin745@gmail.com)
 Copyright  : (c) 2026 SK Mainuddin. All Rights Reserved.
-Sealed UTC : 2027-01-01T18:16:21Z
+Sealed UTC : 2027-01-01T18:42:22Z
 Policy     : Restricted Read-Only Academic Inspection | No Copying, Derivatives, Commercial Use, or AI/ML/TDM Ingestion
 
 ================================================================================
 SHA-256 FILE PROVENANCE MANIFEST (6 files)
 ================================================================================
 5e240222b6807e80a236af99f58f26fe618bb9a452354fed7ce72ccdc6d14d2b  .gitignore
-dd9189c9db94a67a556242be507909673ce22dbaa50ac38cde218e1d6d2fdc96  PROFESSOR_BRIEF.md
-4f0a18cd7403c6c6921bdbeaa647d80b94b4bcebcd6dec9ec157e9305def96a8  README.md
-62bdc5a961810283e21a61ebc61d94021cd6a534c95b31d820a8319551948de3  _verify_all_stats.py
-2d5f79493a2e82333229666b9a8293b5a39a14ee6e5939ecd8e5d69f9b2d5bfa  generate_charts.py
+68b600a78f5001c92a21c490fdf545f62ff4dd59fee2371de683205bb4e8bfce  PROFESSOR_BRIEF.md
+89aca5a71bf2c3c4a67e7a44ad4ae58e65f876db986db2bd1c14c5050d1a0205  README.md
+692181226822d3f714cfa1f955e11954a44814110e171c40f7d443f2a6b52b8f  _verify_all_stats.py
+f9a48e2be1ed81de90c8a0fce143d594a0f90971a7437e898cf55da673e3f674  generate_charts.py
 baf724595be71875daf3c914fc66b90726c682b028f2e3429eddf7e57cdf4b45  verification_report.json

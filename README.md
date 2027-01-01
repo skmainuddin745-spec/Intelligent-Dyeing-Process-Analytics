@@ -214,7 +214,7 @@ Every reported statistic is independently re-derived in `_verify_all_stats.py` f
 
 - [PROFESSOR_BRIEF.md](PROFESSOR_BRIEF.md) - Executive research summary - all findings traceable to source data
 - [verification_report.json](verification_report.json) - Machine-readable audit log - 28/28 PASS
-- Related project: [AI-Closed-Loop-Dyeing-Bangladesh](https://github.com/skmainuddin745-spec/AI-Closed-Loop-Dyeing-Bangladesh) - Full closed-loop ML pipeline
+- Related project: [Intelligent-Dyeing-Recipe-Protocol-Bangladesh](https://github.com/skmainuddin745-spec/Intelligent-Dyeing-Recipe-Protocol-Bangladesh) - Full closed-loop ML pipeline
 - Welch's ANOVA: Welch, B.L. (1951). *On the comparison of several mean values.* Biometrika, 38, 330-336.
 - Michaelis-Menten: Johnson, K.A. & Goody, R.S. (2011). *The original Michaelis constant.* Biochemistry, 50(39), 8264-8269.
 
